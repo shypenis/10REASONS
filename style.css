@@ -1,0 +1,69 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(to bottom right, #ffe0ec, #ffc3e0);
+  overflow-x: hidden;
+  color: hsl(350, 91%, 77%);
+}
+
+h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 3rem;
+  text-align: center;
+  margin-top: 40px;
+  color: #ec9898;
+  text-shadow: 2px 2px #e08996;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  padding-bottom: 100px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px 0;
+  font-size: 1.3rem;
+  color: #533737;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+
+.hearts::before, .hearts::after {
+  content: '💖 💕 💓 💗 💘 💞';
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  animation: float 10s linear infinite;
+  font-size: 2rem;
+  opacity: 0.3;
+}
+
+.hearts::after {
+  animation-delay: 5s;
+}
+
+@keyframes float {
+  0% {
+    top: 100%;
+  }
+  100% {
+    top: -10%;
+  }
+}
